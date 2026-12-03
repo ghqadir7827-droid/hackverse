@@ -1,0 +1,41 @@
+{
+  "system": {
+    "name": "Neural Job-Candidate Matching Engine",
+    "version": "2.0.0",
+    "seed": 42
+  },
+  "embedding_model": {
+    "repo_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimension": 384,
+    "max_seq_length": 256,
+    "device": "cpu"
+  },
+  "matching_head": {
+    "hidden_dim": 256,
+    "dropout": 0.2,
+    "label_smoothing": 0.04
+  },
+  "retrieval": {
+    "backend": "faiss",
+    "index_type": "IndexFlatIP",
+    "stage_a_top_k": 50,
+    "stage_b_top_k": 20,
+    "max_per_company": 3
+  },
+  "calibration": {
+    "method": "platt",
+    "n_bins": 10
+  },
+  "classification_thresholds": {
+    "safe_fit": 75.0,
+    "stretch_fit": 50.0,
+    "reach_fit": 30.0,
+    "poor_fit": 0.0
+  },
+  "skills_ontology": {
+    "sources": ["ESCO_v1.1", "ONET_28_0"],
+    "exact_weight": 1.0,
+    "partial_weight": 0.65,
+    "penalty_per_missing": 0.15
+  }
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "scenario_name": "A. Python Backend Developer",
+    "candidate_id": "demo_sw_eng",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ],
+    "years_exp": 2.5,
+    "top_recommended_job": "Backend Developer",
+    "top_job_company": "TechNova Corp",
+    "match_score": 93.8,
+    "fit_class": "SAFE FIT",
+    "matched_skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Docker"
+    ],
+    "missing_skills": [],
+    "explanation": "Strong alignment in backend developer roles. backed by verified core proficiencies in python, fastapi, sql. with comprehensive coverage across required competencies."
+  },
+  {
+    "scenario_name": "B. Data Analyst",
+    "candidate_id": "demo_data_analyst",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Pandas",
+      "Statistics"
+    ],
+    "years_exp": 3.0,
+    "top_recommended_job": "Quantitative Analyst",
+    "top_job_company": "Company 24",
+    "match_score": 91.9,
+    "fit_class": "SAFE FIT",
+    "matched_skills": [
+      "Tableau",
+      "Python",
+      "Pandas"
+    ],
+    "missing_skills": [
+      "Machine Learning"
+    ],
+    "explanation": "Moderate occupational alignment with quantitative analyst. backed by verified core proficiencies in tableau, python, pandas. with notable gaps in machine learning."
+  },
+  {
+    "scenario_name": "C. Frontend Developer",
+    "candidate_id": "demo_frontend",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "HTML5"
+    ],
+    "years_exp": 3.0,
+    "top_recommended_job": "React Engineer",
+    "top_job_company": "Company 65",
+    "match_score": 93.4,
+    "fit_class": "SAFE FIT",
+    "matched_skills": [
+      "JavaScript",
+      "TypeScript",
+      "Next.js",
+      "Html5"
+    ],
+    "missing_skills": [],
+    "explanation": "Cross-disciplinary pivot toward react engineer. backed by verified core proficiencies in javascript, typescript, next.js. with comprehensive coverage across required competencies."
+  },
+  {
+    "scenario_name": "D. Cloud DevOps Engineer",
+    "candidate_id": "demo_devops",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD"
+    ],
+    "years_exp": 4.5,
+    "top_recommended_job": "Site Reliability Engineer",
+    "top_job_company": "Company 33",
+    "match_score": 92.6,
+    "fit_class": "SAFE FIT",
+    "matched_skills": [
+      "AWS",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "missing_skills": [],
+    "explanation": "Moderate occupational alignment with site reliability engineer. backed by verified core proficiencies in aws, kubernetes, ci/cd. with comprehensive coverage across required competencies."
+  },
+  {
+    "scenario_name": "E. Fresh Computer Science Graduate",
+    "candidate_id": "demo_fresh_grad",
+    "skills": [
+      "Python",
+      "SQL",
+      "Git"
+    ],
+    "years_exp": 0.0,
+    "top_recommended_job": "Backend Developer",
+    "top_job_company": "TechNova Corp",
+    "match_score": 91.3,
+    "fit_class": "SAFE FIT",
+    "matched_skills": [
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "FastAPI",
+      "Docker"
+    ],
+    "explanation": "Moderate occupational alignment with backend developer. backed by verified core proficiencies in python, sql. with notable gaps in fastapi, docker."
+  }
+]

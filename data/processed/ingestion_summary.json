@@ -1,0 +1,17 @@
+{
+  "dataset_name": "cnamuangtoun/resume-job-description-fit",
+  "license": "Apache 2.0",
+  "total_raw_train_records": 6241,
+  "total_raw_test_records": 1759,
+  "ingested_train_pairs": 1200,
+  "records_with_pii_redacted": 44,
+  "processed_file": "data/processed/external_pairs.jsonl",
+  "processing_time_sec": 23.33,
+  "class_breakdown": {
+    "SAFE_FIT": 400,
+    "STRETCH_FIT": 400,
+    "POOR_FIT": 400
+  },
+  "avg_skills_per_candidate": 3.01,
+  "avg_skills_per_job": 2.27
+}

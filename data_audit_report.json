@@ -1,0 +1,24 @@
+{
+  "total_candidate_records": 39,
+  "total_job_records": 78,
+  "total_matching_pairs": 496,
+  "train_pairs": 343,
+  "val_pairs": 68,
+  "test_pairs": 85,
+  "zero_leakage_verified": true,
+  "label_provenance_distribution": {
+    "dataset": 5,
+    "hard_negative": 18,
+    "weak_supervision": 211,
+    "synthetic": 119,
+    "ontology": 143
+  },
+  "fit_class_distribution": {
+    "SAFE_FIT": 213,
+    "STRETCH_FIT": 144,
+    "REACH_FIT": 18,
+    "POOR_FIT": 121
+  },
+  "avg_candidate_text_length_chars": 458.2,
+  "avg_job_text_length_chars": 469.5
+}
